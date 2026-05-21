@@ -1,0 +1,56 @@
+{
+  "@context": {
+    "CIP100": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0100/README.md#",
+    "hashAlgorithm": "CIP100:hashAlgorithm",
+    "body": {
+      "@id": "CIP100:body",
+      "@context": {
+        "references": {
+          "@id": "CIP100:references",
+          "@container": "@set",
+          "@context": {
+            "GovernanceMetadata": "CIP100:GovernanceMetadataReference",
+            "Other": "CIP100:OtherReference",
+            "label": "CIP100:reference-label",
+            "uri": "CIP100:reference-uri",
+            "referenceHash": {
+              "@id": "CIP100:referenceHash",
+              "@context": {
+                "hashDigest": "CIP100:hashDigest",
+                "hashAlgorithm": "CIP100:hashAlgorithm"
+              }
+            }
+          }
+        },
+        "comment": "CIP100:comment",
+        "externalUpdates": {
+          "@id": "CIP100:externalUpdates",
+          "@context": {
+            "title": "CIP100:update-title",
+            "uri": "CIP100:uri"
+          }
+        }
+      }
+    },
+    "authors": {
+      "@id": "CIP100:authors",
+      "@container": "@set",
+      "@context": {
+        "name": "http://xmlns.com/foaf/0.1/name",
+        "witness": {
+          "@id": "CIP100:witness",
+          "@context": {
+            "witnessAlgorithm": "CIP100:witnessAlgorithm",
+            "publicKey": "CIP100:publicKey",
+            "signature": "CIP100:signature"
+          }
+        }
+      }
+    }
+  },
+  "authors": [],
+  "body": {
+    "comment": "I’m voting yes because Leios is what makes Cardano capable of supporting the next major wave of crypto usage: AI agents doing transactions at scale. As agent-based systems start interacting with DeFi, payments, trading, and on-chain services, they won’t transact occasionally like humans — they’ll generate constant, high-frequency activity. Without a major throughput increase, blockspace becomes the limiting factor. Leios’ 10–65x capacity expansion ensures the network can handle machine-speed transaction flows while still keeping fees low and confirmations fast. This matters even more when combined with the broader ecosystem direction: AI agents, automated wallets, and cross-chain systems will need infrastructure where thousands or millions of micro-actions can happen per second without congestion. Leios is essentially preparing Cardano to be usable not just by people, but by autonomous systems operating continuously in the background. That’s the kind of demand shift that turns blockchains from financial platforms into full execution layers for digital economies. Let's get this thing passed!\n"
+  },
+  "hashAlgorithm": "blake2b-256"
+}
